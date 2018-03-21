@@ -1,3 +1,3 @@
-The assests that will be put into the battleship game include:
+The assets that will be put into the battleship game include:
 
 A number of images that include a picture of open water, pictures of various ships such as the Carrier, Battleship, Crusier, Submarine and Destroyer, Markers to indicate to each player a hit or a miss and a grid refernce to allow both players to make accurate calls and be more organised apart from images various sounds such as a missle being fired, a missle making contact with another ship, a missle missing the ships and landing in the water as well as various explosion sounds will be included into the game to make the game more appealing.
