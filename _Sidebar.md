@@ -12,3 +12,8 @@
 [[Assets]]
 
 # Battleship Project Meeting
+[[Functional Issues]]
+
+[[Extension ideas and Features]]
+
+[[Document Details]]
