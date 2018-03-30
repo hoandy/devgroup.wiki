@@ -14,8 +14,10 @@
 # Battleship Project Meeting
 [[Functional Issues]]
 
-[[Extension ideas and Features]]
-
 [[Document Details]]
 
 [[Researching Standards]]
+
+[[Files not being Used]]
+
+[[Extension ideas and Features]]
