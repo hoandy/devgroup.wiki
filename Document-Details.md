@@ -1,1 +1,2 @@
-.
+# Research what tools can be used to convert VB to C#
+There are many tools that can be found online that can be used to convert VB code into C# code and one of those tools can be found on the website https://www.carlosag.net/tools/codetranslator/ this website/tool allows you to insert any code consisting of C#, VB.Net as well as Java and it will automatically convert it into a code of your choosing but in our case we can enter the VB code and convert it into a C# code to make it a lot easier for us to complete one of our tasks asking to perform a conversion from VB to C#.
