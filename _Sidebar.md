@@ -17,3 +17,5 @@
 [[Extension ideas and Features]]
 
 [[Document Details]]
+
+[[Researching Standards]]
