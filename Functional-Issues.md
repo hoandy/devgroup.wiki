@@ -5,6 +5,8 @@ Errors:
 * If you click same spot it counts as a shot on scoreboard
 * High scores don’t update
 * No message saying if you won or lost
+* there is no way to visualize for the play turn of opponent player.
+* the game does not give you a clue where the ships can be like in the original one.
 
 What works:
 * When you miss there is blue 
@@ -17,4 +19,7 @@ What works:
 * High score button shows list of high scores
 * Quit button works
 * Play button works
+* The game sound effects seems natural and work well.
+* your hit and miss works fine (does not freeze).
+
 
