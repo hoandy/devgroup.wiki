@@ -37,3 +37,13 @@ Model:
 * presented it changes the view into a sea tile instead of a ship tile
 * ShipName: The name of all ships in the game.
 * Tile View: The values that are visable for a given tile
+
+Sounds:
+* error: Error sound for when placing a battleship in an invalid place on the board
+* hit: Hit sound to allow the player to know when they have hit an enemy ship
+* horrordrone: Main Menu idle sounds (background music)
+* lose: Lose sound to notify the player that all their battleships were destroyed and have lost the game
+* sink: Sink sound effect to notify the players that a battleship has sunken
+* SwinGameStart: Startup sound effect for SwinGame
+* watershot: Sound effect to notify the attacking player that they have hit no ships 
+* winner: Sound effect to notify the player that they have destroyed all the enemies battleships
