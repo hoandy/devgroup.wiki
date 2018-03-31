@@ -1,7 +1,11 @@
 Errors:
 * When changing ship position, the ship doesn’t move where the cursor is (not centred correctly)
+* When clicking any button on the page it does not click where the cursor is pointed
 * Changing position horizontally does not work
+* Changing position vertically does not work
 * No compass directions eg (3-5 etc)
+* Cannot rotate battleships in placement stage
+* Inconsistent when clicking play button 
 * If you click same spot it counts as a shot on scoreboard
 * High scores don’t update
 * No message saying if you won or lost
