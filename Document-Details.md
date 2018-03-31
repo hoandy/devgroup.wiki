@@ -1,3 +1,4 @@
+# Battleships
 Src:
 * DeploymentController – allows the user to change the position of the ship on the grid
 * DiscoveryController – battle phase (selecting location; if it hits or not)
@@ -38,6 +39,17 @@ Model:
 * ShipName: The name of all ships in the game.
 * Tile View: The values that are visable for a given tile
 
+# Resources
+
+Animations: 
+* The animations folder contains the SwinGame splash screen on the startup
+
+Fonts:
+* The fonts folder contains the fonts that are being used in the battleships game for example the fonts of the texts that are shown on the main menu
+
+Images:
+* The images folder contains all the images that are being used in the battleships game for example the play button or the images of each battleship
+
 Sounds:
 * error: Error sound for when placing a battleship in an invalid place on the board
 * hit: Hit sound to allow the player to know when they have hit an enemy ship
@@ -47,3 +59,4 @@ Sounds:
 * SwinGameStart: Startup sound effect for SwinGame
 * watershot: Sound effect to notify the attacking player that they have hit no ships 
 * winner: Sound effect to notify the player that they have destroyed all the enemies battleships
+
