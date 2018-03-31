@@ -16,8 +16,6 @@
 
 [[Document Details]]
 
-[[Researching Standards]]
-
 [[Files not being used]]
 
 [[Extension ideas and Features]]
