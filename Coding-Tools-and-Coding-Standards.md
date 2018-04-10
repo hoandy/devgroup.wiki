@@ -5,6 +5,7 @@ An advantage of developerfusion is that you are able to copy and paste the code 
 Advantages of Carlosag.net is that it is very quick and efficient when converting the code because you can get the file that you wish to convert and it will do the whole file. The disadvantage of this is that you have to use a file and not just copy and paste the code.
 * http://converter.telerik.com/
 Advantages of converter.telerik is that it is very easy to use and the format of the program is very simple. However, some times when some visual basic code is being uploaded it is unable to do so.
+
 The coding standards that are going to be used are illustrated in Microsofts C# Coding Conventions (C# Programming Guide)
 https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
 
