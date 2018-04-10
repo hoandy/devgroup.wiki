@@ -19,3 +19,5 @@
 [[Files not being used]]
 
 [[Extension ideas and Features]]
+
+[[Coding Tools and Coding Standards]]
