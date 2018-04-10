@@ -8,6 +8,7 @@ Errors:
 * If you click same spot it counts as a shot on scoreboard
 * High scores don’t update
 * there is no way to visualize for the play turn of opponent player.
+* Difficulty doesn't do anything
 
 What works:
 * When you miss there is blue 
