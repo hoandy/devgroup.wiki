@@ -1,5 +1,5 @@
 # Ship.cs
-`public int Column { get { return _col; } }
+> public int Column { get { return _col; } }
 
 public Direction Direction {
 	get { return _direction; }
@@ -19,4 +19,4 @@ public void Hit() { _hitsTaken = _hitsTaken + 1; }
 
 ..
 
-public bool IsDestroyed { get { return Hits == Size; } }`
+public bool IsDestroyed { get { return Hits == Size; } }
